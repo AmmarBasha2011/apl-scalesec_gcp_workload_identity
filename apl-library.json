@@ -1,0 +1,20 @@
+{
+  "name": "scalesec_gcp_workload_identity",
+  "package": "scalesec-gcp-workload-identity",
+  "version": "1.0.0",
+  "title": "مكتبة scalesec_gcp_workload_identity للغة APL",
+  "description": "مكتبة scalesec_gcp_workload_identity للغة APL. كلمات عربية للغة APL تلف حزمة scalesec_gcp_workload_identity.",
+  "entry": "scalesec_gcp_workload_identity_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "scalesec-gcp-workload-identity"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "scalesec_gcp_workload_identity"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-scalesec_gcp_workload_identity"
+}
