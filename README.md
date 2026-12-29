@@ -1,3 +1,5 @@
+Last updated: 2026-12-19
+
 # مكتبة scalesec_gcp_workload_identity للغة APL
 
 مكتبة scalesec_gcp_workload_identity للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `scalesec_gcp_workload_identity`.
